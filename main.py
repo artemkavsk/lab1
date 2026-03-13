@@ -52,11 +52,9 @@ less = sum(x < 0 for x in nums)
 greater = sum(x > 0 for x in nums)
 total = len(nums)
 
-print(f'Положитель: {less}')
-print(f'positive: {greater}')
-print()
+
 RED_TXT = '\u001b[31m'
 BLUE_TXT = '\u001b[34m'
-print(f'{RED_TXT}negative{END} ({less}) {less * 100 / total:.2f}% {RED}{" " * less}{END}')
-print(f'{BLUE_TXT}positive{END} ({greater}) {greater * 100 / total:.2f}% {BLUE}{" " * greater}{END}')
+print(f'{RED_TXT}negative{END} ({less}) {less * 100 / total:.2f}% {RED}{" " * less}{END}{" " * (total - less)}')
+print(f'{BLUE_TXT}positive{END} ({greater}) {greater * 100 / total:.2f}% {BLUE}{" " * greater}{END}{" " * (total - greater)}')
 
